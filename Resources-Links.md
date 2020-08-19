@@ -15,7 +15,7 @@ Here is a non exhaustive list of links and blog which can help you in your Big D
 
 * What is a data lake? https://aws.amazon.com/big-data/datalakes-and-analytics/what-is-a-data-lake/
 * Building Data Lakes on AWS https://d1.awsstatic.com/whitepapers/Storage/data-lake-on-aws.pdf AWS white paper.
-
+* Well Architecture Tools : https://aws.amazon.com/well-architected-tool/ 
 
 # TECHNICAL BLOGS and PRESENTATIONS
 
