@@ -11,3 +11,5 @@
 2. Amazon Redshift is a datawarehouse which can handle complex analytic queries running with minimal latency
 
 3. S3 is commonly used as Datalake and Reshift as data warehouse. The Business intelligence dashboard tool is QuickSight. 
+
+4. In order to increase high availability of Hbase data, we can use EMR FS to store data instead of HDFS and enable consistent view. In addition we can also create the cluster with multiples master nodes, and point the Hbase root dir to S3 bucket. 
