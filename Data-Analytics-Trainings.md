@@ -9,3 +9,5 @@
 - Use Kinesis Streams if you want to customize processing with streaming data
 
 2. Amazon Redshift is a datawarehouse which can handle complex analytic queries running with minimal latency
+
+3. S3 is commonly used as Datalake and Reshift as data warehouse. The Business intelligence dashboard tool is QuickSight. 
