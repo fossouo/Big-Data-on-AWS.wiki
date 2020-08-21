@@ -15,3 +15,7 @@
 4. In order to increase high availability of Hbase data, we can use EMR FS to store data instead of HDFS and enable consistent view. In addition we can also create the cluster with multiples master nodes, and point the HBase root dir to S3 bucket. 
 
 5. With Amazon Cloudwatch Subscriptiion you can get access to your logs in real time and push it in ES & Kibana for further investigation 
+
+Glue : 
+
+6. It's possible to enable job metrics in AWS Glue in other to estimate the number of Data processing Units (DPUs) that can be used to scale out an AWS Glue Job. **https://docs.aws.amazon.com/glue/latest/dg/monitor-debug-capacity.html**
