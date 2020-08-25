@@ -16,12 +16,14 @@
 
 5. With Amazon Cloudwatch Subscriptiion you can get access to your logs in real time and push it in ES & Kibana for further investigation 
 
+6. While building custom consumer always make sure that the parent shard completely before processing the child shards. This gives a guarantee on the order of messages. 
+
 Glue : 
 
-6. It's possible to enable job metrics in AWS Glue in other to estimate the number of Data processing Units (DPUs) that can be used to scale out an AWS Glue Job. **https://docs.aws.amazon.com/glue/latest/dg/monitor-debug-capacity.html**
+7. It's possible to enable job metrics in AWS Glue in other to estimate the number of Data processing Units (DPUs) that can be used to scale out an AWS Glue Job. **https://docs.aws.amazon.com/glue/latest/dg/monitor-debug-capacity.html**
 
 RedShift : 
 
-7. In other to efficiently load data in RedShift, it's recommended to proceed in two steps : 
+8. In other to efficiently load data in RedShift, it's recommended to proceed in two steps : 
      - the first step consist to choose a good distribution keys at the table creation as this will be used to load the data 
      - the second step consist to split the data to a multiple of the number of slices available on the cluster (eg : DS2.XL have 2 slices, DS2.8XL have 32 slices). You need to make sure that the split size is between 1 MB and 1 GB as Redshift doesn't take this in consideration. 
